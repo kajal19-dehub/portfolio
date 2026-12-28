@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tmp/
+*.log
+.env*
+/resume.pdf
+/profile.png
+/contact.png
+/Kajal-Dwivedi-Portfolio.zip
+/.github/modernize/.runtime/
