@@ -138,15 +138,15 @@ export const portfolio: Portfolio = {
   education: [
     {
       date: 'Aug 2023 – Present', title: 'B.Tech in Computer Science and Engineering',
-      organization: 'Lovely Professional University · Phagwara, Punjab', description: 'CGPA 6.9',
+      organization: 'Lovely Professional University · Phagwara, Punjab',
     },
     {
       date: 'Apr 2022 – Mar 2023', title: 'Intermediate · Physics, Chemistry and Mathematics',
-      organization: 'Army Public School JRC · Jalandhar Cantt, Punjab', description: '80%',
+      organization: 'Army Public School JRC · Jalandhar Cantt, Punjab',
     },
     {
       date: 'Apr 2019 – Mar 2020', title: 'Matriculation',
-      organization: 'Army Public School JRC · Jalandhar Cantt, Punjab', description: '84%',
+      organization: 'Army Public School JRC · Jalandhar Cantt, Punjab',
     },
   ],
 }
