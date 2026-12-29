@@ -77,6 +77,9 @@ function ExperienceCard({item}: {item: Milestone}) {
     <div><h3>{item.url ? <a href={item.url} {...external}>{item.title} <FiExternalLink aria-hidden="true" /></a> : item.title}</h3>
       <p className="org">{item.organization}</p>
       {item.description && <p>{item.description}</p>}
+      {item.profile && <a className="profile-link" href={item.profile.url} {...external}>
+        {item.profile.label} <FiExternalLink aria-hidden="true" />
+      </a>}
     </div>
   </article>
 }

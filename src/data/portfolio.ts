@@ -12,6 +12,7 @@ export interface Milestone {
   description?: string
   logo?: string
   url?: string
+  profile?: { label: string; url: string }
 }
 
 interface Portfolio {
@@ -116,6 +117,7 @@ export const portfolio: Portfolio = {
   awards: [
     {
       date: 'Jan 2024', title: '200+ programming problems solved', organization: 'LeetCode & HackerRank',
+      profile: { label: 'LeetCode · Kajal__19', url: 'https://leetcode.com/u/Kajal__19/' },
     },
     {
       date: 'Mar 2025', title: 'Web Development Workshop', organization: 'Workshop participation',

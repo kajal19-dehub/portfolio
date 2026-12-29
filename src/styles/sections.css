@@ -116,6 +116,7 @@ a.project:hover { border-color: #ccc; transform: translateY(-3px); }
 .milestone h3 { font-size: 16.8px; margin-bottom: 4px; letter-spacing: 0; }
 .milestone a:hover { text-decoration: underline; }
 .milestone a svg { font-size: .8em; }
+.milestone .profile-link { color: #ffa116; }
 .milestone .org { color: white; font-size: 14.72px; font-weight: 500; margin-bottom: 8px; }
 .meta { display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--muted); font-size: 13.12px; gap: 14px; }
 .meta span { display: flex; align-items: center; }
