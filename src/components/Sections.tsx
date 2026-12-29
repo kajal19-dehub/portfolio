@@ -1,13 +1,13 @@
 import type { IconType } from 'react-icons'
 import {
-  SiAngular, SiBootstrap, SiCplusplus, SiCoursera, SiDocker, SiExpress,
+  SiAngular, SiAnsible, SiBootstrap, SiCplusplus, SiCoursera, SiDocker, SiExpress,
   SiGeeksforgeeks, SiGithub, SiHtml5, SiInfosys, SiJavascript, SiJsonwebtokens,
   SiLeetcode, SiLinux, SiMongodb, SiMysql, SiNextdotjs, SiNodedotjs, SiPython, SiReact,
-  SiRender, SiTypescript, SiVercel, SiWhatsapp,
+  SiPuppet, SiRender, SiTerraform, SiTypescript, SiVercel, SiWhatsapp,
 } from 'react-icons/si'
-import { FaCss3Alt, FaJava, FaLinkedin, FaGraduationCap, FaCode } from 'react-icons/fa'
+import { FaAws, FaCss3Alt, FaJava, FaLinkedin, FaGraduationCap, FaCode } from 'react-icons/fa'
 import { VscOpenai, VscCode } from 'react-icons/vsc'
-import { FiMail, FiDatabase, FiRepeat, FiServer, FiExternalLink } from 'react-icons/fi'
+import { FiActivity, FiMail, FiDatabase, FiRepeat, FiServer, FiExternalLink } from 'react-icons/fi'
 import { portfolio as p, type Milestone, type Project } from '../data/portfolio'
 import { AsciiPortrait } from './AsciiPortrait'
 import { AnimatedHeading } from './AnimatedHeading'
@@ -22,6 +22,8 @@ const logos: Record<string, [IconType,string]> = {
   Java: [FaJava, '#f44336'], 'C++': [SiCplusplus, '#5798ca'], Python: [SiPython, '#ffdb4e'],
   HTML5: [SiHtml5, '#e54d26'], CSS3: [FaCss3Alt, '#3d8fc6'],
   Docker: [SiDocker, '#139fed'], GitHub: [SiGithub, '#eee'], Linux: [SiLinux, '#ddd'],
+  Ansible: [SiAnsible, '#ee4545'], AWS: [FaAws, '#ff9900'], Terraform: [SiTerraform, '#9675ff'],
+  Puppet: [SiPuppet, '#ffae1a'], Nagios: [FiActivity, '#71c8f4'],
   Vercel: [SiVercel, '#ddd'], Render: [SiRender, '#b69cf6'], MySQL: [SiMysql, '#4393ac'],
   'Visual Studio': [VscCode, '#b27be2'], JDBC: [FiDatabase, '#c69267'],
   'REST APIs': [FiServer, '#82cad3'], 'CI/CD basics': [FiRepeat, '#559cf5'],

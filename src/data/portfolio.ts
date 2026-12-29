@@ -97,7 +97,10 @@ export const portfolio: Portfolio = {
     Languages: ['Java', 'JavaScript', 'C++', 'Python', 'TypeScript'],
     Frontend: ['React', 'Angular', 'HTML5', 'CSS3', 'Bootstrap'],
     'Backend & Databases': ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'JDBC', 'MySQL', 'MongoDB'],
-    'DevOps, Cloud & Tools': ['Docker', 'GitHub', 'CI/CD basics', 'Linux', 'Vercel', 'Render', 'Visual Studio'],
+    'DevOps, Cloud & Tools': [
+      'Docker', 'Ansible', 'AWS', 'Terraform', 'Puppet', 'Nagios',
+      'GitHub', 'CI/CD basics', 'Linux', 'Vercel', 'Render', 'Visual Studio',
+    ],
     'Soft Skills': ['Problem solving', 'Teamwork', 'Communication', 'Adaptability', 'Critical thinking'],
   },
   experience: [
